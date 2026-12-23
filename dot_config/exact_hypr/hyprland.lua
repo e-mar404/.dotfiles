@@ -31,7 +31,7 @@ hl.monitor({
 local terminal    = "ghostty"
 local fileManager = "nautilus"
 local menu        = "fuzzel"
-local browser     = "zen-browser"
+local browser     = "google-chrome-stable"
 
 
 -------------------

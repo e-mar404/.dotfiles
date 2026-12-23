@@ -92,7 +92,6 @@ malcontent
 man-db
 man-pages
 marksman
-mp3tag
 nano
 nautilus
 neofetch
@@ -140,8 +139,6 @@ ttf-nerd-fonts-symbols
 ttf-jetbrains-mono-nerd
 v4l2loopback-dkms
 vim
-vlc-luajit
-vlc-plugin-ffmpeg
 vulkan-intel
 vulkan-nouveau
 vulkan-radeon
@@ -165,10 +162,10 @@ xwaylandvideobridge
 yay
 yay-debug
 yelp
-zen-browser-bin
 zoxide
 zram-generator
 zsh
 zsh-completions
 zsh-theme-powerlevel10k-git
 hyprpolkitagent
+brightnessctl
