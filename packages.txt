@@ -171,3 +171,4 @@ zram-generator
 zsh
 zsh-completions
 zsh-theme-powerlevel10k-git
+hyprpolkitagent

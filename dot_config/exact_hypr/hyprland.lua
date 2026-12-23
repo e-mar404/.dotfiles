@@ -17,7 +17,7 @@
 -- See https://wiki.hypr.land/Configuring/Basics/Monitors/
 hl.monitor({
     output   = "",
-    mode     = "preferred",
+    mode     = "2560x1440@74.97Hz",
     position = "auto",
     scale    = "1",
 })
@@ -47,6 +47,7 @@ hl.on("hyprland.start", function ()
   hl.exec_cmd("waybar")
   hl.exec_cmd("hyprpaper")
   hl.exec_cmd("1password")
+  hl.exec_cmd("hyprpolkitagent")
 end)
 
 
@@ -59,7 +60,6 @@ end)
 hl.env("XCURSOR_SIZE", "24")
 hl.env("HYPRCURSOR_SIZE", "24")
 hl.env("QT_QPA_PLATFORM", "wayland;xcb")
-
 
 -----------------------
 ----- PERMISSIONS -----
